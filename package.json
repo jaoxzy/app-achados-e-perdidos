@@ -1,0 +1,12 @@
+{
+  "name": "achados-perdidos-ifbaiano",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App Android de Achados e Perdidos do IF Baiano",
+  "scripts": {
+    "servir": "npx serve www",
+    "android:adicionar": "npx cap add android",
+    "android:sincronizar": "npx cap sync android",
+    "android:abrir": "npx cap open android"
+  }
+}

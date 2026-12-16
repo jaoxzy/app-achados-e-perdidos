@@ -1,0 +1,6 @@
+{
+  "appId": "br.edu.ifbaiano.achadosperdidos",
+  "appName": "Achados e Perdidos",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
